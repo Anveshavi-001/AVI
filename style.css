@@ -1,0 +1,10 @@
+*{
+    margin-left: 50px;
+}
+h1,h3{
+    color:aquamarine;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color:grey;
+}
